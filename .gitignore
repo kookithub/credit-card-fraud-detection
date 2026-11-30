@@ -1,0 +1,16 @@
+# data and large outputs (kept local only)
+data/
+logs/
+subs/
+notebooks/
+kernels/*/out/
+*.npy
+*.npz
+*.parquet
+# secrets: never in the repo
+*.env
+*token*.txt
+kaggle.json
+# misc
+__pycache__/
+.ipynb_checkpoints/

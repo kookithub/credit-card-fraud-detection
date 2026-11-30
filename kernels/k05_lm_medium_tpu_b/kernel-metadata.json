@@ -1,0 +1,22 @@
+{
+ "id": "artkoo/s6e11-cf-lm-medium-tpu-b",
+ "title": "s6e11-cf-lm-medium-tpu-b",
+ "code_file": "k05_lm_medium_tpu_b.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_tpu": true,
+ "enable_internet": true,
+ "dataset_sources": [
+  "uditjain13/credit-card-fraud-detection-2026"
+ ],
+ "kernel_sources": [
+  "mojjeed/s6e11-k9-gpt-2-storyteller-tpu",
+  "artkoo/s6e11-cf-lm-medium-tpu-a"
+ ],
+ "competition_sources": [
+  "playground-series-s6e11"
+ ],
+ "machine_shape": "TpuV5E8"
+}

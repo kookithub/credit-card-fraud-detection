@@ -1,0 +1,5 @@
+sub,file,stacker,members,cv_auc,public_lb,private_lb,final_pick
+s01,s01_stack_clean_lr_top100.csv,K02 v1 LR top-100 (top-k chosen on full data),clean,0.95284,0.95283,0.94927,
+s02,s02_stack_v2_clean_nested_top70.csv,K02 v2 LR nested top-70,clean,0.95259,0.95302,0.94912,#2
+s03,s03_stack_v2_all_nested_top100.csv,K02 v2 LR nested top-100,all (incl. third-party stacks),0.95283,0.95206,0.94869,rejected (leak)
+s04,s04_stack_v4_clean_grid_avg.csv,K02 v4 average of 9 nested LR fits (C x k grid),clean,0.95266,0.95310,0.94939,#1
